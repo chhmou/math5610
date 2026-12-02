@@ -341,16 +341,16 @@
   </section>
 
   <section id="exams">
-    <h2>Exams</h2>
-    <div class="lectures hw">
+    <h2>Midterm exam</h2>
+    <p>The midterm was a <strong>50-minute in-class exam on Fri, Oct 30</strong>, held during the regular class meeting in Old Main 203.</p>
+    <div class="lectures hw" id="examList" style="margin-top:16px">
       <div class="lec">
         <span class="no">MT</span>
-        <span class="due">Fri, Oct 30 (in class)</span>
-        <span><a href="https://usu.box.com/s/REPLACE-EXAM-LINK">Exam (PDF, USU login)</a></span>
-        <span><a href="https://usu.box.com/s/REPLACE-SOLN-LINK">Solutions (PDF, USU login)</a></span>
+        <span class="due">Fri, Oct 30 · in class, 50 min</span>
+        <span><a href="https://usu.box.com/s/g75eej8iz84abht03klaf55qqimtnxue">Solutions (PDF, USU login)</a></span>
       </div>
     </div>
-    <p class="note">One in-class midterm exam on Friday, October 30, during the regular class time (10:30–11:20 a.m., Old Main 203). The exam paper and solutions are posted on USU Box after the exam; both require a USU sign-in to open.</p>
+    <p class="note">The midterm solutions are shared on USU Box and require a USU sign-in to open. The exam paper itself is not posted.</p>
   </section>
 
   <script>
@@ -431,7 +431,7 @@
       [0,"Fri, Oct 9","Fall Break — no class"],
       [16,"Mon, Oct 12"],[17,"Wed, Oct 14"],[18,"Fri, Oct 16"],[19,"Mon, Oct 19"],[20,"Wed, Oct 21"],
       [21,"Fri, Oct 23"],[22,"Mon, Oct 26"],[23,"Wed, Oct 28"],
-      [-1,"Fri, Oct 30","Midterm exam (in class)","Midterm","#exams"],
+      [-1,"Fri, Oct 30","Midterm exam — in class, 50 minutes","Midterm","#exams"],
       ["Nov",""],
       [24,"Mon, Nov 2"],[25,"Wed, Nov 4"],[26,"Fri, Nov 6"],[27,"Mon, Nov 9"],[28,"Wed, Nov 11"],
       [29,"Fri, Nov 13"],
@@ -536,16 +536,6 @@
       div.appendChild(fileLink(`${HW_BASE}hw${n}-soln.pdf`, `Solutions (PDF)`));
       hwList.appendChild(div);
     }
-
-    // Midterm links: hidden until the Box placeholders are replaced with real links.
-    document.querySelectorAll('#exams a').forEach(a => {
-      if (a.href.includes("REPLACE")) {
-        const span = document.createElement("span");
-        span.className = "pending";
-        span.textContent = a.textContent.replace(/\s*\(.*\)$/, "") + " — posted after the exam";
-        a.replaceWith(span);
-      }
-    });
   </script>
 
   <section id="materials">
@@ -576,7 +566,7 @@
       <li>Mon, Sep 7 — Labor Day (university holiday)</li>
       <li>Mon, Sep 21 — no class (instructor travel)</li>
       <li>Fri, Oct 9 — Fall Break</li>
-      <li>Fri, Oct 30 — Midterm exam (in class)</li>
+      <li>Fri, Oct 30 — Midterm exam (in class, 50 minutes)</li>
       <li>Mon, Nov 16 — class online via <a href="https://usu.zoom.us/j/88337030763?pwd=PFnKxFhJh4yjiEFklmXcNswLVIajn1.1">Zoom</a> (usual time)</li>
       <li>Wed, Nov 18 — no class (instructor travel)</li>
       <li>Fri, Nov 20 — no class (canceled)</li>
